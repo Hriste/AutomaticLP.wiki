@@ -4,3 +4,4 @@
 
 ## Trial Runs
 * [Initial 1K run (4/5/20)](https://github.com/Hriste/AutomaticLP/wiki/Initial-1K-Run)
+* [Initial 10K run (4/11/20)](https://github.com/Hriste/AutomaticLP/wiki/Initial-10K-Run-(4-11-20))
