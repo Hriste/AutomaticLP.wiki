@@ -13,9 +13,21 @@ NOTE: these aren't the actual test images but locally generated one (I'm still r
 # Confusion Matrix
 Confusion Matrix plotted based on 0.5 IOU
 
-I think the indexing in the plot is 1 off (will fix) but given that this is doing really well, better on the numbers than the letters but that is to be expected since there are just a lot more samples of the numbers than the letter - additional training (or samples) should help fix that. 
+## 100 Images
+I messed up my initial confusion matrix (I was running off an old set of detections), and I corrupted the TF records in the meantime so I generated 100 new test samples (total, so 40 test images) and got the following confusion matrix - looks all good 
+
+Indexing in this plot is 1 off - now fixed
 
 ![Confusion Matrix plot](https://github.com/Hriste/AutomaticLP/blob/10KInitialRun/Documentation/ConfusionMatrix.png)
 
-# Precision & Recall
 ![precision and recall chart](https://github.com/Hriste/AutomaticLP/blob/10KInitialRun/Documentation/percisionANDrecall.png)
+
+### 10K Images
+To check that I could restart training on MARCC I made a new (as compared to what this was originally trained on) 10K image set (so 4K test image) and trained for another couple thousand steps (I got a checkpoint at 65K steps and stopped) and then evaluated this larger test image set... Not as good 
+![](https://github.com/Hriste/AutomaticLP/blob/10KInitialRun/Documentation/Screenshot%20from%202020-04-12%2015-13-25.png)
+
+You can obviously tell there are a lot more samples, especially for the numbers but the better performance along the diagonal goes away.
+
+(Side Note - tensorflow doesn't like a class id of 0 so the class id of 0 is 32 which is why it's on the bottom rather than with the other digits)
+
+![](https://github.com/Hriste/AutomaticLP/blob/10KInitialRun/Documentation/Screenshot%20from%202020-04-12%2015-13-12.png)
