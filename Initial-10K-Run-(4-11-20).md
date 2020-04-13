@@ -31,3 +31,22 @@ You can obviously tell there are a lot more samples, especially for the numbers 
 (Side Note - tensorflow doesn't like a class id of 0 so the class id of 0 is 32 which is why it's on the bottom rather than with the other digits)
 
 ![](https://github.com/Hriste/AutomaticLP/blob/10KInitialRun/Documentation/Screenshot%20from%202020-04-12%2015-13-12.png)
+
+#### Other IOUs
+It occurred to me that an IOU of 0.5 may not be the right IOU / Confidence threshold to look at the confusion matrix with since it could be getting flooded with samples so I ran the confusion matrix with higher thresholds - you'll see these are better - basically, it's doing well sometimes but there's a lot of noise in the system still likely needing more training.
+
+##### 0.8 IOU / Confidence Threshold
+![](https://github.com/Hriste/AutomaticLP/blob/10KInitialRun/Documentation/IOU8.png)
+![](https://github.com/Hriste/AutomaticLP/blob/10KInitialRun/Documentation/8table.png)
+
+##### 0.9 IOU / Confidence Threshold
+![](https://github.com/Hriste/AutomaticLP/blob/10KInitialRun/Documentation/IOU9.png)
+![](https://github.com/Hriste/AutomaticLP/blob/10KInitialRun/Documentation/table9.png)
+
+##### 0.95 IOU / Confidence Threshold
+![](https://github.com/Hriste/AutomaticLP/blob/10KInitialRun/Documentation/IOU95.png)
+![](https://github.com/Hriste/AutomaticLP/blob/10KInitialRun/Documentation/95table.png)
+
+##### 0.99 IOU / Confidence Threshold
+![](https://github.com/Hriste/AutomaticLP/blob/10KInitialRun/Documentation/IOU99.png)
+![](https://github.com/Hriste/AutomaticLP/blob/10KInitialRun/Documentation/99table.png)
