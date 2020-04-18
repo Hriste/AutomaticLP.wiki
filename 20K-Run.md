@@ -1,0 +1,21 @@
+# 20K Images 
+(12K training, 8K testing)  
+Run on 5/18/20  
+
+**NOTE: I've realized that I've been plotting the confusion matrices wrong (the precision, recall tables are ok though)**
+
+## Confusion Matrix
+
+"The final row and column correspond to the class “nothing” which is used to indicate when an object of a specific class was not detected, or an object that was detected wasn’t part of the ground-truth."  
+
+That the biggest difference I notice between these two matrices, the 20K either by the additional images or more training has less relative entries in the "nothing" column. 
+
+Here's the confusion Matrix for the 20K training to 168K steps.  
+![](https://github.com/Hriste/AutomaticLP/blob/master/20CM.png)
+
+For comparison here's the (real) confusion matrix for the 10K training to 90k steps
+![](https://github.com/Hriste/AutomaticLP/blob/master/10KCM.png)
+
+## Precision & Recall
+Precision & Recall table for 20K training images dataset
+![](https://github.com/Hriste/AutomaticLP/blob/master/20kPR.png)
