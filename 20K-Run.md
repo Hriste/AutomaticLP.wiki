@@ -1,6 +1,6 @@
 # 20K Images 
 (12K training, 8K testing)  
-Run on 5/18/20  
+Run on 4/18/20  
 
 **NOTE: I've realized that I've been plotting the confusion matrices wrong (the precision, recall tables are ok though)**
 
