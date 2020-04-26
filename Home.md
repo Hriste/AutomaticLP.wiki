@@ -7,3 +7,4 @@
 * [Initial 10K run (4/11/20)](https://github.com/Hriste/AutomaticLP/wiki/Initial-10K-Run-(4-11-20))
 * [Initial 20K run (4/18/20)](https://github.com/Hriste/AutomaticLP/wiki/20K-Run)
 * [Fixed Sizing - Run 1](https://github.com/Hriste/AutomaticLP/wiki/Fixed-Sizing-Issues---10K)
+* [Faster RCNN Inception v2](https://github.com/Hriste/AutomaticLP/wiki/Faster-RCNN-Inception)
