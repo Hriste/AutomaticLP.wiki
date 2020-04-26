@@ -2,7 +2,7 @@
 [37 Reasons why your Neural Network is not Working (Medium)](https://blog.slavv.com/37-reasons-why-your-neural-network-is-not-working-4020854bd607)
 
 # Models & Architectures
-[Tensorflow Object Detection Models Overview](https://towardsdatascience.com/deep-learning-for-object-detection-a-comprehensive-review-73930816d8d9)
+[Tensorflow Object Detection Models Overview](https://towardsdatascience.com/deep-learning-for-object-detection-a-comprehensive-review-73930816d8d9)  
 [Architecture Overviews](https://towardsdatascience.com/an-intuitive-guide-to-deep-network-architectures-65fdc477db41)
 
 ## SSD
