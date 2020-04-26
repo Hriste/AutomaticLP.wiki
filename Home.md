@@ -11,3 +11,4 @@
 ### Model / Architecture Comparison
 * [Faster RCNN Inception v2](https://github.com/Hriste/AutomaticLP/wiki/Faster-RCNN-Inception)
 * [Faster RCNN Resnet 101](https://github.com/Hriste/tf_object_detection_cm/blob/master/faster_rcnn_resnet100.zip)
+* [SSD Inception v2](https://github.com/Hriste/AutomaticLP/wiki/SSD-Inception-v2)
