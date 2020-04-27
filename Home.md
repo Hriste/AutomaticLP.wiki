@@ -9,6 +9,8 @@
 * [Fixed Sizing - Run 1](https://github.com/Hriste/AutomaticLP/wiki/Fixed-Sizing-Issues---10K)
 
 ### Model / Architecture Comparison
+**[SUMMARY](https://github.com/Hriste/AutomaticLP/wiki/Comparison-Summary)**
+
 * [Faster RCNN Inception v2](https://github.com/Hriste/AutomaticLP/wiki/Faster-RCNN-Inception)
 * [Faster RCNN Resnet 101](https://github.com/Hriste/AutomaticLP/wiki/Faster-RCNN-Resnet-101)
 * [SSD Inception v2](https://github.com/Hriste/AutomaticLP/wiki/SSD-Inception-v2)
