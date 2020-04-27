@@ -1,4 +1,5 @@
 # RFCN Resnet 101
+[RFCN description](https://medium.com/@jonathan_hui/understanding-region-based-fully-convolutional-networks-r-fcn-for-object-detection-828316f07c99)  
 [Config Spec HERE](https://github.com/Hriste/AutomaticLP/blob/master/configs/rfcn_resnet101_coco.config)  
 10 Image Dataset total.  
 
