@@ -6,21 +6,21 @@ Tensorflow Object Detection API groups its built-in data augmentation in the "pr
 [Preprocessor function code & descriptions can be found here.](https://github.com/tensorflow/models/blob/master/research/object_detection/core/preprocessor.py)
 
 ## Built-In Data Augmentation Methods to Try
-[ ] Random Pixel Value Scale
-[ ] Random Image Scale
-[ ] Random Adjust Brightness
-[ ] Random Adjust Contrast
-[ ] Random Crop Image
-[ ] Random Pad Image
-[ ] Random Crop & Pad Image
-[ ] Random Black Patches
-[ ] Random JPEG Quality
-[ ] [Random Patch Gaussian](https://arxiv.org/abs/1906.02611)
-[ ] Random Resize Image
-[ ] Random Rotation
+- [ ] Random Pixel Value Scale
+- [ ] Random Image Scale
+- [ ] Random Adjust Brightness
+- [ ] Random Adjust Contrast
+- [ ] Random Crop Image
+- [ ] Random Pad Image
+- [ ] Random Crop & Pad Image
+- [ ] Random Black Patches
+- [ ] Random JPEG Quality
+- [ ] [Random Patch Gaussian](https://arxiv.org/abs/1906.02611)
+- [ ] Random Resize Image
+- [ ] Random Rotation
 
 ### Try If Background (Color) is Applied
-[ ] Random RBG to Grey
-[ ] Random Adjust Hue
-[ ] Random Adjust Saturation
-[ ] Random Distort Color
+- [ ] Random RBG to Grey
+- [ ] Random Adjust Hue
+- [ ] Random Adjust Saturation
+- [ ] Random Distort Color
