@@ -20,3 +20,6 @@
 
 # Tools
 [mlxtend - machine learning python library](http://rasbt.github.io/mlxtend/)
+
+# General Refrences
+[Latest Deep Learning OCR](https://hackernoon.com/latest-deep-learning-ocr-with-keras-and-supervisely-in-15-minutes-34aecd630ed8)
