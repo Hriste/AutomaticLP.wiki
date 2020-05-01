@@ -9,6 +9,8 @@
 [Original (?) SSD Network Paper](https://arxiv.org/pdf/1512.02325.pdf) (Look at Choosing scales & aspect ratios for default boxes section)  
 [Helpful Notes on TF params for SSD](https://towardsdatascience.com/going-deep-into-object-detection-bed442d92b34)
 
+# Data Augmentation
+[Tensorflow Tutorial](https://www.tensorflow.org/tutorials/images/data_augmentation)
 
 # Evaluation
 [Explanation of mAP (precision & recall) ](https://medium.com/@jonathan_hui/map-mean-average-precision-for-object-detection-45c121a31173)  
