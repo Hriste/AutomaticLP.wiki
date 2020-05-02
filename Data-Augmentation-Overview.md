@@ -10,7 +10,7 @@ Tensorflow Object Detection API groups its built-in data augmentation in the "pr
 - [ ] Random Image Scale
 - [ ] Random Adjust Brightness
 - [ ] Random Adjust Contrast
-- [ ] Random Crop Image
+- [X] [Random Crop Image](https://github.com/Hriste/AutomaticLP/wiki/Random-Crop)
 - [ ] Random Pad Image
 - [ ] Random Crop & Pad Image
 - [ ] Random Black Patches
