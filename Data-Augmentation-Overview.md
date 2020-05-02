@@ -15,7 +15,7 @@ Tensorflow Object Detection API groups its built-in data augmentation in the "pr
 - [ ] Random Crop & Pad Image
 - [ ] Random Black Patches
 - [ ] Random JPEG Quality
-- [ ] [Random Patch Gaussian](https://arxiv.org/abs/1906.02611)
+- [X] [Random Patch Gaussian](https://github.com/Hriste/AutomaticLP/wiki/Gaussian-Noise) (5/1/20)
 - [ ] Random Resize Image
 - [ ] Random Rotation
 
