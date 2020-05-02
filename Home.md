@@ -19,3 +19,4 @@
 
 ### [Data Augmentation](https://github.com/Hriste/AutomaticLP/wiki/Data-Augmentation-Overview)
 * [Gaussian Noise](https://github.com/Hriste/AutomaticLP/wiki/Gaussian-Noise)
+* [Random Crop](https://github.com/Hriste/AutomaticLP/wiki/Random-Crop)
