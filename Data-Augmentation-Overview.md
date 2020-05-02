@@ -17,7 +17,7 @@ Tensorflow Object Detection API groups its built-in data augmentation in the "pr
 - [ ] Random JPEG Quality
 - [X] [Random Patch Gaussian](https://github.com/Hriste/AutomaticLP/wiki/Gaussian-Noise) (5/1/20)
 - [ ] Random Resize Image
-- [ ] Random Rotation
+- [X] [Random Rotate](https://github.com/Hriste/AutomaticLP/wiki/Rotate) (5/2/20)
 
 ### Try If Background (Color) is Applied
 - [ ] Random RBG to Grey
