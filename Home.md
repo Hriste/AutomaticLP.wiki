@@ -21,3 +21,4 @@
 * [Gaussian Noise](https://github.com/Hriste/AutomaticLP/wiki/Gaussian-Noise)
 * [Random Crop](https://github.com/Hriste/AutomaticLP/wiki/Random-Crop)
 * [Random Rotate](https://github.com/Hriste/AutomaticLP/wiki/Rotate)
+* [JPEG Compression (level 2) ](https://github.com/Hriste/AutomaticLP/wiki/JPEG-Compression-Data-Augmentation)
