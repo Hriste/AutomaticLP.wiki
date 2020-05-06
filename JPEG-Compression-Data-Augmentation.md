@@ -10,8 +10,8 @@ This modifies the generation path as follows:
 
 ### To Do
 There are some updates needed to make this work (coming soon)
-- [ ] Update Set Up to include libraries needed for this [(installation notes)](https://imgaug.readthedocs.io/en/latest/source/installation.html)
-- [ ] Improve user interface plugin to our script for selecting augmenters to use (right now it's a y/n for jpeg)
+- [X] Update Set Up to include libraries needed for this [(installation notes)](https://imgaug.readthedocs.io/en/latest/source/installation.html)
+- [X] Improve user interface plugin to our script for selecting augmenters to use (right now it's a y/n for jpeg)
 
 ## Actual Test Run
 Ran a run on a 2k full image set (800 test images)   
