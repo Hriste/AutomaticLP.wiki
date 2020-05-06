@@ -8,8 +8,7 @@
 * [Initial 20K run (4/18/20)](https://github.com/Hriste/AutomaticLP/wiki/20K-Run)
 * [Fixed Sizing - Run 1](https://github.com/Hriste/AutomaticLP/wiki/Fixed-Sizing-Issues---10K)
 
-### Model / Architecture Comparison
-**[SUMMARY](https://github.com/Hriste/AutomaticLP/wiki/Comparison-Summary)**
+### [Model / Architecture Comparison](https://github.com/Hriste/AutomaticLP/wiki/Comparison-Summary)
 
 * [Faster RCNN Inception v2](https://github.com/Hriste/AutomaticLP/wiki/Faster-RCNN-Inception)
 * [Faster RCNN Resnet 101](https://github.com/Hriste/AutomaticLP/wiki/Faster-RCNN-Resnet-101)
@@ -22,3 +21,4 @@
 * [Random Crop](https://github.com/Hriste/AutomaticLP/wiki/Random-Crop)
 * [Random Rotate](https://github.com/Hriste/AutomaticLP/wiki/Rotate)
 * [JPEG Compression (level 2) ](https://github.com/Hriste/AutomaticLP/wiki/JPEG-Compression-Data-Augmentation)
+* [Motion Blur (Kernel Size 25)](https://github.com/Hriste/AutomaticLP/wiki/Motion-Blur-Data-Augmentation)
