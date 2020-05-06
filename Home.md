@@ -1,6 +1,7 @@
 # Automatic LP Wiki
 ## Demos / Walkthroughs
-[Training Walkthrough (youtube link)](https://youtu.be/irMbEhf_J2o)
+[Setup Walkthrough ](https://youtu.be/9M0q_lzqRDQ) (youtube link)  
+[Training Walkthrough ](https://youtu.be/irMbEhf_J2o) (youtube link) - **UPDATE COMING SOON**
 
 ## Trial Runs
 * [Initial 1K run (4/5/20)](https://github.com/Hriste/AutomaticLP/wiki/Initial-1K-Run)
