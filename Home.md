@@ -23,5 +23,6 @@
 * [Random Rotate](https://github.com/Hriste/AutomaticLP/wiki/Rotate)
 * [JPEG Compression (level 2) ](https://github.com/Hriste/AutomaticLP/wiki/JPEG-Compression-Data-Augmentation)
 * [Motion Blur (Kernel Size 25)](https://github.com/Hriste/AutomaticLP/wiki/Motion-Blur-Data-Augmentation)
+* [Affine](https://github.com/Hriste/AutomaticLP/wiki/Affine)
 
 ### [Size Comparison](https://github.com/Hriste/AutomaticLP/wiki/Size-Comparison)
