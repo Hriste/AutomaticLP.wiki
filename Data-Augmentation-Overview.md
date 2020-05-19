@@ -4,6 +4,7 @@
 Switched to using augmentation outside of tensorflow api, [imgaug description here](https://github.com/Hriste/AutomaticLP/wiki/JPEG-Compression-Data-Augmentation)
 - [X] [JPEG Compression ](https://github.com/Hriste/AutomaticLP/wiki/JPEG-Compression-Data-Augmentation) (5/4/20)
 - [X] [Motion Blur](https://github.com/Hriste/AutomaticLP/wiki/Motion-Blur-Data-Augmentation) (5/5/20)
+- [X] [Affine](https://github.com/Hriste/AutomaticLP/wiki/Affine) (5/18/20)
 
 # Tensorflow
 Tensorflow Object Detection API groups its built-in data augmentation in the "preprocessor" functions which also includes some functions to convert input data into formats useable for a given model.  
