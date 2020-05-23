@@ -18,3 +18,7 @@ There is a pretty significant loss for several of the characters, this might be 
 
 Sample Test Image:  
 ![](https://github.com/Hriste/AutomaticLP/blob/master/Documentation/affine/5ZA3244.jpeg)
+
+## Smaller Rotation
+re-ran Affine test run with rotation bounded to +/-5 degrees rather than the +/- 15 degrees to see if that improved performance (all else being the same). This seems to clear up the issues with "E" and "F" but the issue with "7" and "Z" persists.  
+![](https://github.com/Hriste/AutomaticLP/blob/master/Documentation/affine/smallerAffine.png)
